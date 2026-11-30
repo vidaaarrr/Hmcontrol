@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101b2b">
+<title>پیشنهاد استراتژی رسانه‌ای همایون اسمارت</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap');
+:root{--bg:#0b1220;--panel:#111d2e;--panel2:#17263a;--line:rgba(255,255,255,.11);--text:#edf3fa;--muted:#a9b8c9;--blue:#55b8ee;--cyan:#83e0e5;--gold:#e7c68c;--green:#91d6b2;--max:1120px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:'Vazirmatn',Tahoma,sans-serif;line-height:1.9}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}.hero{min-height:92vh;display:flex;align-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 15% 15%,rgba(55,155,205,.22),transparent 40%),radial-gradient(ellipse at 90% 80%,rgba(85,184,238,.12),transparent 35%),linear-gradient(135deg,#0b1220,#12243a 60%,#0b1422);border-bottom:1px solid var(--line)}.hero:after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:46px 46px;mask-image:linear-gradient(to bottom,black,transparent)}.hero .wrap{position:relative;z-index:1;padding:90px 0}.eyebrow{color:var(--cyan);font-size:.82rem;font-weight:700;letter-spacing:.08em}.hero h1{font-size:clamp(2.4rem,6vw,5.2rem);line-height:1.22;margin:22px 0 18px;max-width:850px;font-weight:900}.hero h1 span{color:var(--blue)}.lead{font-size:1.12rem;color:#c5d3e2;max-width:760px}.meta{display:flex;gap:12px;flex-wrap:wrap;margin-top:35px}.pill{border:1px solid var(--line);border-radius:999px;padding:7px 15px;color:#c9d6e4;font-size:.85rem;background:rgba(255,255,255,.04)}.hero-note{margin-top:65px;color:#8398ad;font-size:.8rem}
+nav{position:sticky;top:0;z-index:20;background:rgba(9,17,29,.9);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}nav .wrap{display:flex;gap:22px;overflow:auto;padding:12px 0;white-space:nowrap}nav a{font-size:.82rem;color:#bdcbd9}nav a:hover{color:var(--cyan)}
+section{padding:86px 0;border-bottom:1px solid var(--line)}.kicker{color:var(--blue);font-size:.78rem;font-weight:800}.section-head{max-width:780px;margin-bottom:34px}.section-head h2{font-size:clamp(1.8rem,4vw,3rem);line-height:1.35;margin:8px 0 14px}.section-head p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}.card{background:linear-gradient(145deg,rgba(24,41,62,.94),rgba(15,27,43,.96));border:1px solid var(--line);border-radius:20px;padding:24px}.card h3{margin:0 0 8px;font-size:1.1rem}.card p,.card li{color:var(--muted);font-size:.94rem}.span4{grid-column:span 4}.span6{grid-column:span 6}.span8{grid-column:span 8}.span12{grid-column:span 12}.number{font-size:2rem;color:var(--cyan);font-weight:900;line-height:1.2}.tag{display:inline-block;color:var(--cyan);font-size:.75rem;border:1px solid rgba(131,224,229,.25);padding:3px 10px;border-radius:20px;margin-bottom:12px}.callout{border-right:3px solid var(--blue);background:rgba(85,184,238,.08);padding:18px 22px;border-radius:12px;color:#dce9f5}.muted{color:var(--muted)}ul{padding-right:20px;margin:10px 0}li{margin:5px 0}.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;align-items:stretch}.flow .step{padding:18px;border:1px solid var(--line);border-radius:15px;background:var(--panel)}.step b{display:block;color:var(--cyan);margin-bottom:5px}.step small{color:var(--muted)}.timeline{border-right:1px solid rgba(131,224,229,.4);margin-right:8px;padding-right:24px}.episode{position:relative;margin:0 0 25px}.episode:before{content:"";position:absolute;right:-30px;top:9px;width:10px;height:10px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 5px rgba(85,184,238,.12)}.episode h3{margin:0 0 4px}.episode p{margin:0;color:var(--muted)}.metric{font-size:1.65rem;font-weight:900;color:var(--cyan)}.table{width:100%;border-collapse:collapse;font-size:.9rem}.table th,.table td{text-align:right;padding:13px;border-bottom:1px solid var(--line);vertical-align:top}.table th{color:var(--cyan);font-weight:700}.table td{color:var(--muted)}.quote{font-size:1.35rem;font-weight:700;line-height:1.8;color:#eaf5ff}.footer{padding:50px 0;text-align:center;color:#8ea2b8}.footer strong{color:var(--cyan)}.cta{display:inline-block;margin-top:20px;padding:12px 22px;border-radius:12px;background:linear-gradient(90deg,#3b9ed4,#5cc5d0);color:#071522;font-weight:800}
+@media(max-width:760px){.wrap{width:min(100% - 28px,var(--max))}.hero{min-height:80vh}.hero .wrap{padding:70px 0}.span4,.span6,.span8{grid-column:span 12}.flow{grid-template-columns:1fr 1fr}section{padding:62px 0}.table{font-size:.8rem}.table th,.table td{padding:9px 7px}}
+@media(max-width:420px){.flow{grid-template-columns:1fr}.meta{gap:7px}.pill{font-size:.75rem}}
+@media print{body{background:#fff;color:#152233}.hero{min-height:auto;background:#102238!important;print-color-adjust:exact}.card{break-inside:avoid}.hero,.card,nav{print-color-adjust:exact}nav{display:none}section{padding:35px 0}.muted,.card p,.card li,.section-head p,.episode p,.table td{color:#536273}}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+ <div class="wrap">
+  <div class="eyebrow">STRATEGIC SOCIAL MEDIA & YOUTUBE PROPOSAL</div>
+  <h1>از پیج فروش تا <span>رسانه اثرگذار صنعت ساختمان</span></h1>
+  <p class="lead">پیشنهاد توسعه سوشال‌مدیا و یوتیوب همایون اسمارت با تمرکز بر جذب سازندگان، انبوه‌سازان، مهندسان برق، پیمانکاران و تصمیم‌گیرندگان پروژه‌های ساختمانی؛ نه صرفاً افزایش عدد فالوئر.</p>
+  <div class="meta"><span class="pill">استراتژی محتوا</span><span class="pill">رشد یوتیوب</span><span class="pill">برندسازی B2B</span><span class="pill">توسعه ارتباطات و فروش پروژه‌ای</span></div>
+  <div class="hero-note">پیشنهاد همکاری و نقشه راه اجرایی · نسخه ارائه مدیریتی</div>
+ </div>
+</header>
+<nav><div class="wrap">
+<a href="#diagnosis">وضعیت فعلی</a><a href="#opportunity">فرصت رشد</a><a href="#role">ارزش استخدام</a><a href="#show">اتاق تصمیم</a><a href="#blueprint">از نقشه تا کلید</a><a href="#club">باشگاه سازندگان</a><a href="#youtube">استراتژی یوتیوب</a><a href="#roadmap">نقشه راه</a><a href="#measurement">KPI</a>
+</div></nav>
+
+<section id="diagnosis"><div class="wrap">
+ <div class="section-head"><div class="kicker">01 / CURRENT POSITION</div><h2>همایون اسمارت از کجا شروع می‌کند؟</h2><p>بر اساس توضیحاتی که از وضعیت فعلی کسب‌وکار ارائه شده، همایون اسمارت بخش مهمی از مسیر حضور در شبکه‌های اجتماعی را طی کرده است. بنابراین پیشنهاد من بازطراحی صفر تا صد پیج نیست؛ بلکه ساختن لایه‌ای بالاتر روی زیرساخت موجود است.</p></div>
+ <div class="grid">
+  <article class="card span4"><div class="number">01</div><h3>تولیدکننده بودن</h3><p>برند فقط فروشنده محصول نیست و به پشتوانه تولید و دانش محصول دسترسی دارد؛ این موضوع ظرفیت روایت تخصصی، نمایش فرایند و اعتمادسازی عمیق‌تر ایجاد می‌کند.</p></article>
+  <article class="card span4"><div class="number">02</div><h3>فروش و شبکه فروش</h3><p>طبق توضیحات، فروش از طریق شبکه‌ای از برق‌کاران و مخاطبان حرفه‌ای نیز انجام می‌شود. پس سوشال‌مدیا باید این شبکه را تقویت کند، نه اینکه صرفاً دوباره همان مخاطب را جذب کند.</p></article>
+  <article class="card span4"><div class="number">03</div><h3>حضور فعال در سوشال‌مدیا</h3><p>برند در معرفی محصول، آموزش و ایجاد جامعه مخاطبان فعالیت داشته است. فرصت بعدی، ساخت دارایی رسانه‌ای اختصاصی و نفوذ در حلقه تصمیم‌گیرندگان پروژه‌هاست.</p></article>
+ </div>
+ <div class="callout" style="margin-top:18px"><b>نکته تشخیصی:</b> این جمع‌بندی بر اساس اطلاعات ارائه‌شده از سوی کارفرماست، نه ممیزی کامل Insights، نرخ تبدیل، وب‌سایت یا عملکرد کانال یوتیوب. در شروع همکاری، داده‌های واقعی بررسی و خط مبنا ثبت می‌شوند.</div>
+</div></section>
+
+<section id="opportunity"><div class="wrap">
+ <div class="section-head"><div class="kicker">02 / THE NEXT LEVEL</div><h2>مرحله بعد، بیشتر پست گذاشتن نیست</h2><p>وقتی فروش و کامیونیتی اولیه وجود دارد، رشد بعدی از تغییر جایگاه رسانه می‌آید: از رسانه‌ای که درباره محصولات خودش حرف می‌زند، به رسانه‌ای که صنعت ساختمان برای دیدن تجربه‌ها، پروژه‌ها و آدم‌های مهم آن به آن مراجعه می‌کند.</p></div>
+ <div class="grid">
+  <article class="card span6"><span class="tag">از محصول‌محوری</span><h3>به صنعت‌محوری</h3><p>در کنار معرفی محصول، درباره تصمیم‌های طراحی، اجرای پروژه، هزینه‌ها، چالش‌ها و آینده صنعت ساختمان محتوا تولید می‌کنیم.</p></article>
+  <article class="card span6"><span class="tag">از مخاطب عمومی</span><h3>به تصمیم‌گیرنده B2B</h3><p>محتوا را برای سازنده، انبوه‌ساز، مهندس برق، پیمانکار و مدیر پروژه طراحی می‌کنیم؛ کسانی که می‌توانند چندین واحد یا یک پروژه کامل را به مشتری تبدیل کنند.</p></article>
+  <article class="card span6"><span class="tag">از انتشار مقطعی</span><h3>به دارایی محتوایی ماندگار</h3><p>برنامه‌های سریالی، مستند پروژه و آرشیو یوتیوب می‌سازیم؛ محتواهایی که پس از روز انتشار نیز قابل جست‌وجو، ارجاع و استفاده در مذاکره فروش باشند.</p></article>
+  <article class="card span6"><span class="tag">از تعامل</span><h3>به رابطه تجاری قابل پیگیری</h3><p>برای هر برنامه مسیر مشخصی از مشاهده محتوا تا ثبت درخواست، جلسه بررسی پروژه و پیگیری فرصت فروش تعریف می‌کنیم.</p></article>
+ </div>
+</div></section>
+
+<section id="role"><div class="wrap">
+ <div class="section-head"><div class="kicker">03 / WHY HIRE ME</div><h2>چرا باید من را استخدام کنید؟</h2><p>پیشنهاد من صرفاً مدیریت انتشار محتوا نیست؛ طراحی و هدایت یک سیستم رسانه‌ای است که به اهداف تجاری همایون اسمارت متصل باشد.</p></div>
+ <div class="grid">
+  <article class="card span6"><h3>۱. نگاه استراتژیک، نه صرفاً اجرایی</h3><p>هر محتوا باید دلیل مشخصی برای تولید داشته باشد: جذب مخاطب درست، ایجاد اعتبار، نمایش توان اجرایی، توسعه ارتباط یا ایجاد فرصت فروش. تقویم محتوا از هدف تجاری شروع می‌شود.</p></article>
+  <article class="card span6"><h3>۲. تبدیل یک پروژه به چندین دارایی رسانه‌ای</h3><p>یک پروژه واقعی می‌تواند به ویدیوی بلند یوتیوب، چندین ریلز، استوری‌های پشت‌صحنه، کاروسل آموزشی، نمونه‌کار فروش و محتوای معرفی محصول تبدیل شود.</p></article>
+  <article class="card span6"><h3>۳. طراحی روایت و سناریو</h3><p>به‌جای محتوای صرفاً معرفی محصول، برای هر برنامه شخصیت، مسئله، کشمکش، مسیر و نتیجه تعریف می‌کنم تا مخاطب برای دنبال‌کردن قسمت بعدی دلیل داشته باشد.</p></article>
+  <article class="card span6"><h3>۴. اتصال اینستاگرام و یوتیوب</h3><p>اینستاگرام برای کشف، تعامل و توزیع سریع؛ یوتیوب برای روایت عمیق، جست‌وجو و ساخت آرشیو تخصصی. هر دو کانال یک استراتژی مشترک خواهند داشت.</p></article>
+  <article class="card span6"><h3>۵. تمرکز بر بازار واقعی</h3><p>کیفیت مخاطب را با تعداد سازندگان، مهندسان و پیمانکاران مرتبط می‌سنجیم؛ نه فقط رشد فالوئر. محتوا باید به گفت‌وگو با افراد دارای پروژه و اختیار تصمیم‌گیری منجر شود.</p></article>
+  <article class="card span6"><h3>۶. سنجش و بهینه‌سازی</h3><p>عملکرد هر فرمت با شاخص‌های خودش بررسی می‌شود؛ از نگهداشت مخاطب و کلیک تا درخواست بررسی پروژه، جلسه تجاری و ارزش فرصت‌های فروش.</p></article>
+ </div>
+ <div class="callout" style="margin-top:18px"><b>خروجی مورد انتظار از نقش من:</b> استراتژی محتوا، طراحی فرمت‌ها، سناریونویسی، برنامه‌ریزی تولید، هدایت انتشار، توسعه یوتیوب، تحلیل عملکرد و اتصال فعالیت رسانه‌ای به سرنخ‌های فروش. اجرای تخصصی فیلم‌برداری، تدوین یا طراحی می‌تواند با تیم داخلی یا همکاران تولید انجام شود.</div>
+</div></section>
+
+<section id="show"><div class="wrap">
+ <div class="section-head"><div class="kicker">04 / ORIGINAL FORMAT 01</div><h2>اتاق تصمیم ساختمان</h2><p><b>THE BUILDERS ROOM</b> — تاک‌شوی تخصصی با اجرای همایون؛ رسانه‌ای برای گفتگو با آدم‌هایی که در صنعت ساختمان تصمیم می‌گیرند، تجربه می‌سازند و مسیر بازار را تغییر می‌دهند.</p></div>
+ <div class="grid">
+  <article class="card span6"><span class="tag">گفتگوهای داخل ایران</span><h3>آدم‌های اثرگذار صنعت</h3><p>انبوه‌سازان، سازندگان، معماران، مهندسان برق، مدیران پروژه، پیمانکاران و تولیدکنندگان. گفتگوها حول تجربه واقعی، تصمیم‌های سخت، اشتباهات پرهزینه و آینده بازار شکل می‌گیرد؛ نه رزومه‌خوانی و پرسش‌های کلیشه‌ای.</p><ul><li>چرا بعضی پروژه‌ها با وجود کیفیت فنی فروش خوبی ندارند؟</li><li>چه تصمیمی در مرحله طراحی جلوی هزینه‌های بعدی را می‌گیرد؟</li><li>سازنده از تأمین‌کننده تجهیزات چه انتظاری دارد؟</li></ul></article>
+  <article class="card span6"><span class="tag">فرمت آنلاین بین‌المللی</span><h3>ایرانی‌های موفق صنعت در خارج از کشور</h3><p>گفتگوی آنلاین با ایرانیانی که در حوزه ساختمان، معماری، مهندسی، اتوماسیون و تکنولوژی ساختمان در کشورهای دیگر تجربه یا دستاورد قابل‌توجه دارند.</p><ul><li>مقایسه تجربه پروژه در ایران و بازارهای دیگر</li><li>نمایش دفتر، پروژه یا تکنولوژی مورد استفاده مهمان</li><li>بررسی استانداردها، روندهای جهانی و فرصت‌های آینده</li></ul></article>
+ </div>
+ <h3 style="margin-top:34px">نمونه موضوعات فصل اول</h3>
+ <div class="grid">
+  <article class="card span4"><h3>ساختمان ایران و اروپا چه تفاوتی دارد؟</h3><p>گفتگو با مهندس ایرانی فعال در بازار اروپا درباره استانداردها، اجرا و فناوری.</p></article>
+  <article class="card span4"><h3>آینده ساختمان هوشمند</h3><p>کدام قابلیت‌ها از حالت لوکس به انتظار عادی خریدار تبدیل می‌شوند؟</p></article>
+  <article class="card span4"><h3>از مهندس ایرانی تا مدیر پروژه بین‌المللی</h3><p>مسیر حرفه‌ای، تجربه‌ها و مهارت‌های موردنیاز برای رشد در صنعت.</p></article>
+  <article class="card span4"><h3>هزینه‌ای که سازنده نباید حذف کند</h3><p>بحث درباره تصمیم‌های زیرساختی و هزینه‌های پنهان پروژه.</p></article>
+  <article class="card span4"><h3>هوشمندسازی سیمی یا بی‌سیم؟</h3><p>گفتگوی فنی درباره کاربرد، محدودیت و انتخاب متناسب با پروژه.</p></article>
+  <article class="card span4"><h3>چه چیزی در صنعت ساختمان بیش از حد تبلیغ می‌شود؟</h3><p>یک گفتگوی صریح و چالشی درباره فاصله تبلیغات و واقعیت بازار.</p></article>
+ </div>
+ <div class="card" style="margin-top:18px"><h3>ساختار و خروجی هر قسمت</h3><div class="flow"><div class="step"><b>۲۰ تا ۳۰ دقیقه</b><small>گفتگوی کامل برای یوتیوب</small></div><div class="step"><b>۶ تا ۱۰ کلیپ</b><small>ریلزهای مستقل و قابل انتشار</small></div><div class="step"><b>۱ کاروسل</b><small>نکات کلیدی یا چکیده گفتگو</small></div><div class="step"><b>استوری و تیزر</b><small>تعامل و معرفی قسمت بعد</small></div></div></div>
+ <div class="callout" style="margin-top:18px"><b>ارزش تجاری:</b> مهمانان هدف، شبکه ارتباطی همایون را گسترش می‌دهند؛ انتشار مشترک دسترسی به مخاطبان حرفه‌ای جدید می‌آورد؛ گفتگوها برند را در جایگاه یک بازیگر آگاه و معتبر صنعت قرار می‌دهند و می‌توانند زمینه معرفی به سازندگان، پیمانکاران و شرکای بالقوه را فراهم کنند.</div>
+</div></section>
+
+<section id="blueprint"><div class="wrap">
+ <div class="section-head"><div class="kicker">05 / ORIGINAL FORMAT 02</div><h2>از نقشه تا کلید</h2><p><b>FROM BLUEPRINT TO KEY</b> — رئالیتی‌مستند تحول یک پروژه هوشمندسازی؛ با الهام از ساختار برنامه‌های تحول خانه مانند برنامه برادران اسکات، اما با تمرکز کامل بر فرایند واقعی طراحی و اجرای هوشمندسازی ساختمان.</p></div>
+ <div class="callout"><b>فرمت اصلی پیشنهادی:</b> یک ویدیوی بلند حدوداً یک‌ساعته برای یوتیوب که مسیر یک پروژه را از اولین تماس کارفرما تا طراحی، انتخاب تجهیزات، اجرا، تست و تحویل روایت می‌کند. از همین ویدیوی مادر، چندین ریلز و محتوای کوتاه برای اینستاگرام استخراج می‌شود.</div>
+ <div class="grid" style="margin-top:18px">
+  <article class="card span8"><span class="tag">YouTube Hero Episode</span><h3>یک پروژه کامل در یک اپیزود یک‌ساعته</h3><p>مخاطب یک ساعت با تیم همراه می‌شود و کل داستان پروژه را می‌بیند. این یک ساعت، زمان تدوین‌شده و فشرده روایت است؛ نه ادعای اینکه اجرای واقعی پروژه در یک ساعت اتفاق افتاده. مراحل ممکن است در روزها یا هفته‌های مختلف فیلم‌برداری شوند و در تدوین به یک داستان منسجم تبدیل شوند.</p><p>هدف این است که ویدیو حس همراهی با یک تیم واقعی را داشته باشد: تماس کارفرما، جلسه نیازسنجی، رفتن پیش طراح و نقشه‌کش، بازدید از ساختمان، تصمیم‌های فنی، خرید و آماده‌سازی تجهیزات، اجرای میدانی، چالش‌ها، تست و تحویل.</p></article>
+  <article class="card span4"><div class="number">~60'</div><h3>مدت اپیزود</h3><p>نسخه کامل و داستان‌محور در یوتیوب؛ مناسب مخاطبی که می‌خواهد فرایند را عمیق و کامل ببیند.</p><div class="number" style="margin-top:18px">8–15</div><h3>کلیپ کوتاه</h3><p>بازه پیشنهادی اولیه برای استخراج ریلز؛ تعداد نهایی وابسته به اتفاقات و کیفیت فوتیج پروژه است.</p></article>
+ </div>
+ <h3 style="margin:36px 0 18px">روایت یک پروژه از ابتدا تا انتها</h3>
+ <div class="timeline">
+  <div class="episode"><h3>۱. تماس کارفرما؛ داستان از اینجا شروع می‌شود</h3><p>کارفرما نیازش را مطرح می‌کند: چه ساختمانی دارد، چه امکاناتی می‌خواهد و چه دغدغه‌ای درباره بودجه یا اجرا دارد. همایون تماس را به جلسه و بازدید تبدیل می‌کند.</p></div>
+  <div class="episode"><h3>۲. جلسه شناخت نیاز و بازدید از ساختمان</h3><p>همراه همایون به محل پروژه می‌رویم؛ وضعیت ساخت، تعداد واحدها، مرحله اجرا، نیازهای کارفرما و محدودیت‌های واقعی را می‌بینیم.</p></div>
+  <div class="episode"><h3>۳. رفتن پیش نقشه‌کش و طراح</h3><p>نیازهای کارفرما روی نقشه بررسی می‌شود. مخاطب می‌بیند چطور خواسته‌ها به طراحی، زیرساخت و تصمیم‌های فنی تبدیل می‌شوند.</p></div>
+  <div class="episode"><h3>۴. انتخاب راهکار، تجهیزات و بودجه</h3><p>گزینه‌ها بررسی می‌شوند؛ چرا یک راهکار انتخاب شد، چه چیزهایی لازم است، چه گزینه‌هایی کنار گذاشته شدند و برآورد هزینه چگونه شکل گرفت.</p></div>
+  <div class="episode"><h3>۵. هماهنگی با عوامل پروژه و آماده‌سازی اجرا</h3><p>هماهنگی با برق‌کار، پیمانکار و سایر عوامل مرتبط؛ بررسی نقشه اجرایی، زمان‌بندی و آماده‌سازی تجهیزات.</p></div>
+  <div class="episode"><h3>۶. اجرای واقعی در ساختمان</h3><p>ورود تیم، نصب، سیم‌کشی یا اتصال تجهیزات، مراحل راه‌اندازی و جزئیات اجرایی را از نزدیک می‌بینیم.</p></div>
+  <div class="episode"><h3>۷. چالش‌ها و تصمیم‌های غیرمنتظره</h3><p>اگر مسئله واقعی در پروژه پیش آمد، آن را پنهان نمی‌کنیم: تغییر نقشه، محدودیت زیرساخت، تغییر خواسته کارفرما یا هماهنگی اجرایی؛ همراه با راه‌حل تیم.</p></div>
+  <div class="episode"><h3>۸. تست، آموزش و تحویل</h3><p>قابلیت‌ها تست می‌شوند، سناریوها نمایش داده می‌شوند، کارفرما کار با سیستم را تجربه می‌کند و نتیجه نهایی با نقطه شروع مقایسه می‌شود.</p></div>
+ </div>
+ <h3 style="margin:35px 0 15px">چرا مخاطب یک ساعت همراه می‌ماند؟</h3>
+ <div class="grid">
+  <article class="card span4"><h3>شخصیت و رابطه</h3><p>همایون، کارفرما، طراح و تیم اجرا شخصیت‌های واقعی داستان‌اند؛ مخاطب با آدم‌ها و تصمیم‌هایشان همراه می‌شود.</p></article>
+  <article class="card span4"><h3>مسئله و تعلیق</h3><p>هر مرحله یک سؤال ایجاد می‌کند: چه چیزی انتخاب می‌شود؟ آیا با نقشه هماهنگ است؟ چالش اجرا چه خواهد بود؟</p></article>
+  <article class="card span4"><h3>نتیجه قابل مشاهده</h3><p>مخاطب از وضعیت اولیه تا نتیجه نهایی را می‌بیند و می‌تواند ارزش فرایند و توان اجرایی شرکت را درک کند.</p></article>
+ </div>
+ <h3 style="margin:35px 0 15px">از یک اپیزود، یک کمپین محتوایی</h3>
+ <table class="table"><thead><tr><th>محتوا</th><th>نمونه خروجی</th><th>کارکرد</th></tr></thead><tbody>
+ <tr><td>ویدیوی کامل یوتیوب</td><td>اپیزود حدوداً یک‌ساعته</td><td>اعتماد عمیق، نمایش توان فنی و آرشیو قابل ارجاع</td></tr>
+ <tr><td>ریلز تماس اولیه</td><td>«کارفرما با ما تماس گرفت و اینو می‌خواست…»</td><td>هوک داستانی و جذب مخاطب</td></tr>
+ <tr><td>ریلز جلسه طراحی</td><td>تبدیل خواسته به نقشه</td><td>نمایش دانش فنی و مشاوره</td></tr>
+ <tr><td>ریلز انتخاب تجهیزات</td><td>چرا این راهکار را انتخاب کردیم؟</td><td>معرفی محصول در بستر نیاز واقعی</td></tr>
+ <tr><td>ریلز اجرای میدانی</td><td>تیم در محل پروژه</td><td>اثبات توان اجرایی</td></tr>
+ <tr><td>ریلز چالش پروژه</td><td>یک مسئله واقعی و راه‌حل</td><td>نمایش تجربه و حل مسئله</td></tr>
+ <tr><td>ریلز نتیجه و واکنش کارفرما</td><td>قبل و بعد و تست امکانات</td><td>اعتمادسازی و ایجاد تقاضا</td></tr>
+ </tbody></table>
+ <div class="callout" style="margin-top:18px"><b>ارزش تجاری:</b> این فرمت یک نمونه‌کار زنده و قابل‌مشاهده می‌سازد. سازنده‌ای که برای یک پروژه چندواحدی دنبال مجری هوشمندسازی است، می‌تواند به‌جای اتکا به ادعاهای تبلیغاتی، روند واقعی همکاری، طراحی، اجرا و تحویل را ببیند. مسیر تبدیل: مشاهده اپیزود ← مراجعه به پیج یا صفحه پروژه ← درخواست مشاوره/بررسی نقشه ← جلسه فنی و برآورد ← فرصت قرارداد.</div>
+ <p class="muted" style="font-size:.85rem;margin-top:15px">پیش‌نیاز تولید: دسترسی و رضایت مکتوب کارفرما، مجوز فیلم‌برداری در محل، هماهنگی با عوامل پروژه، رعایت حریم خصوصی و محرمانگی نقشه‌ها و اطلاعات مالی. هیچ چالش یا نتیجه‌ای نباید ساختگی یا اغراق‌آمیز نمایش داده شود.</p>
+</div></section>
+
+<section id="club"><div class="wrap">
+ <div class="section-head"><div class="kicker">06 / ORIGINAL FORMAT 03</div><h2>باشگاه سازندگان همایون اسمارت</h2><p><b>HOMAYOUN SMART BUILDERS CLUB</b> — شبکه‌ای رسانه‌محور برای سازندگان، مهندسان، پیمانکاران و فعالان تکنولوژی ساختمان؛ جایی که اعضا فقط دنبال‌کننده نیستند و در تولید محتوا، معرفی پروژه و شکل‌دادن به ارتباطات نقش دارند.</p></div>
+ <div class="grid">
+  <article class="card span6"><h3>عضویت هدفمند</h3><p>ثبت‌نام با اطلاعات حرفه‌ای: حوزه فعالیت، شرکت، شهر، نوع پروژه‌ها و علاقه‌مندی‌ها. هدف جذب تعداد زیاد عضو نیست؛ ساخت فهرستی باکیفیت از افراد مرتبط و قابل‌شناسایی است.</p></article>
+  <article class="card span6"><h3>پروژه‌های روی میز</h3><p>هر هفته یک پروژه از اعضا معرفی می‌شود؛ همراه با یک نکته فنی، تصمیم جالب یا مسئله واقعی. این کار به اعضا انگیزه می‌دهد پروژه‌شان در رسانه دیده شود.</p></article>
+  <article class="card span6"><h3>یک سؤال، چند متخصص</h3><p>یک پرسش مشخص برای چند سازنده، مهندس و پیمانکار ارسال می‌شود و پاسخ‌ها در یک ریلز چندصدایی کنار هم قرار می‌گیرند.</p></article>
+  <article class="card span6"><h3>پشت پرده یک تصمیم</h3><p>یک عضو توضیح می‌دهد چرا در پروژه‌اش یک متریال، پیمانکار، سیستم یا راهکار خاص را انتخاب کرده؛ روایت تجربه به‌جای تبلیغ مستقیم.</p></article>
+  <article class="card span6"><h3>پروژه من، چالش من</h3><p>اعضا مسئله واقعی پروژه را مطرح می‌کنند؛ متخصصان پاسخ می‌دهند و موضوع به محتوای آموزشی و گفتگوی تخصصی تبدیل می‌شود.</p></article>
+  <article class="card span6"><h3>بازدید از پروژه اعضا</h3><p>همایون به پروژه منتخب می‌رود؛ سازنده درباره پروژه حرف می‌زند و تیم از بخش‌های مرتبط با هوشمندسازی گزارش تصویری می‌سازد.</p></article>
+  <article class="card span6"><h3>همکاری دو عضو</h3><p>اعضای دارای خدمات مکمل، مثل سازنده و معمار یا مهندس برق و پیمانکار، در یک محتوای مشترک معرفی می‌شوند تا شبکه‌سازی واقعی اتفاق بیفتد.</p></article>
+  <article class="card span6"><h3>اعضا به‌عنوان خبرنگار صنعت</h3><p>اعضا از نمایشگاه، پروژه، تکنولوژی یا اتفاق جالب صنعت ویدیو می‌فرستند. محتوای منتخب با نام و اعتبار حرفه‌ای خودشان منتشر می‌شود.</p></article>
+  <article class="card span6"><h3>سازنده ماه و معرفی اعضا</h3><p>هر ماه یک عضو یا پروژه بر اساس کیفیت تجربه، نوآوری و مشارکت معرفی می‌شود؛ نه صرفاً میزان خرید یا پرداخت.</p></article>
+  <article class="card span6"><h3>بولتن ماهانه صنعت ساختمان</h3><p>جمع‌بندی خبرها، تکنولوژی‌ها، پروژه‌های اعضا و دیدگاه متخصصان در قالب کاروسل یا ویدیوی کوتاه؛ دلیلی برای بازگشت منظم مخاطب.</p></article>
+  <article class="card span6"><h3>چالش ماهانه سازندگان</h3><p>یک موضوع مشخص مطرح می‌شود؛ مثلاً «سه امکانی که در ساختمان بعدی حتماً اجرا می‌کنید چیست؟» پاسخ‌های اعضا به محتوای مشارکتی تبدیل می‌شود.</p></article>
+  <article class="card span6"><h3>نشست و دورهمی تخصصی</h3><p>جلسه آنلاین یا حضوری کوچک با موضوع مشخص؛ گفتگو، معرفی اعضا، شبکه‌سازی و تولید محتوای پس از رویداد.</p></article>
+ </div>
+ <h3 style="margin:34px 0 14px">مدل عضویت پیشنهادی</h3>
+ <div class="grid">
+  <article class="card span4"><span class="tag">سطح ۱</span><h3>Member</h3><p>عضویت پایه، دسترسی به محتوای اختصاصی، نظرسنجی‌ها و بحث‌های تخصصی.</p></article>
+  <article class="card span4"><span class="tag">سطح ۲</span><h3>Contributor</h3><p>اعضای مشارکت‌کننده که تجربه، پروژه و محتوای تخصصی ارسال می‌کنند.</p></article>
+  <article class="card span4"><span class="tag">سطح ۳</span><h3>Featured Member</h3><p>اعضای منتخب برای معرفی پروژه، حضور در برنامه‌ها و رویدادهای اختصاصی.</p></article>
+ </div>
+ <p class="muted" style="font-size:.85rem">سطح‌بندی بر اساس کیفیت مشارکت و اعتبار حرفه‌ای است، نه پرداخت پول یا خرید از همایون اسمارت.</p>
+ <h3 style="margin:34px 0 14px">بسترهای اجرا</h3>
+ <table class="table"><tbody><tr><th>اینستاگرام</th><td>رسانه اصلی، معرفی اعضا، انتشار ریلز و تعامل عمومی</td></tr><tr><th>تلگرام یا گروه تخصصی</th><td>گفتگوی اعضا و پیگیری بحث‌ها با مدیریت و قوانین روشن</td></tr><tr><th>صفحه ثبت‌نام</th><td>دریافت اطلاعات حرفه‌ای و دسته‌بندی اعضا</td></tr><tr><th>یوتیوب</th><td>آرشیو گفتگوها، بازدید پروژه‌ها و محتوای عمیق</td></tr></tbody></table>
+ <div class="callout" style="margin-top:18px"><b>ارزش تجاری:</b> باشگاه راه دسترسی مستقیم و بلندمدت به افراد دارای پروژه و شبکه اجرایی ایجاد می‌کند. سازنده می‌تواند به مهمان برنامه، مشارکت‌کننده یا درخواست‌دهنده بررسی پروژه تبدیل شود؛ مهندس برق و پیمانکار نیز می‌توانند همکار، معرف یا مشتری بالقوه باشند. باشگاه نباید به گروه تبلیغاتی محصولات تبدیل شود؛ ارزش شبکه‌سازی باید واقعی باشد.</div>
+</div></section>
+
+<section id="youtube"><div class="wrap">
+ <div class="section-head"><div class="kicker">07 / YOUTUBE STRATEGY</div><h2>یوتیوب؛ آرشیو عمیق و قابل جست‌وجوی برند</h2><p>یوتیوب را نسخه دوم اینستاگرام نمی‌بینم. این کانال باید محل انتشار محتوای بلند، داستان کامل پروژه‌ها و گفتگوهای تخصصی باشد؛ محتوایی که مخاطب برای یادگیری، بررسی مجری و تصمیم‌گیری خرید به آن مراجعه کند.</p></div>
+ <div class="grid">
+  <article class="card span4"><h3>محتوای شاخص</h3><p>اپیزودهای یک‌ساعته «از نقشه تا کلید» به‌عنوان محتوای اصلی و متمایز کانال.</p></article>
+  <article class="card span4"><h3>گفتگوهای کامل</h3><p>نسخه کامل اتاق تصمیم، شامل مهمانان داخل ایران و ایرانیان فعال در خارج از کشور.</p></article>
+  <article class="card span4"><h3>محتوای تکمیلی</h3><p>ویدیوهای تخصصی درباره انتخاب راهکار، مراحل طراحی، خطاهای رایج و پاسخ به پرسش‌های پرتکرار.</p></article>
+ </div>
+ <h3 style="margin-top:34px">مسیر اتصال دو پلتفرم</h3>
+ <div class="flow"><div class="step"><b>۱. کشف در اینستاگرام</b><small>ریلز جذاب، چالش، لحظه مهم یا نتیجه پروژه</small></div><div class="step"><b>۲. تماشای نسخه کامل</b><small>دعوت به دیدن اپیزود یا گفتگو در یوتیوب</small></div><div class="step"><b>۳. اعتماد و بررسی</b><small>مشاهده فرایند، تخصص، نمونه‌کار و پاسخ‌ها</small></div><div class="step"><b>۴. اقدام تجاری</b><small>ثبت درخواست بررسی نقشه یا جلسه مشاوره پروژه</small></div></div>
+ <div class="callout" style="margin-top:18px"><b>اقدام ضروری:</b> برای ویدیوهای پروژه، لینک یا راه ارتباطی مشخص جهت «درخواست بررسی پروژه هوشمندسازی» در توضیحات و کامنت سنجاق‌شده قرار می‌گیرد. عملکرد این مسیر جداگانه اندازه‌گیری می‌شود.</div>
+</div></section>
+
+<section id="roadmap"><div class="wrap">
+ <div class="section-head"><div class="kicker">08 / FIRST 90 DAYS</div><h2>نقشه راه اجرایی ۹۰ روزه</h2><p>شروع مرحله‌ای باعث می‌شود کیفیت تولید حفظ شود و پیش از توسعه پرهزینه، فرمت‌ها با داده واقعی اعتبارسنجی شوند.</p></div>
+ <div class="grid">
+  <article class="card span4"><span class="tag">روز ۱ تا ۳۰</span><h3>طراحی و پایلوت</h3><ul><li>بررسی Insights و یوتیوب و ثبت خط مبنا</li><li>تعیین مخاطب و پیام هر فرمت</li><li>انتخاب پروژه مناسب و اخذ مجوزها</li><li>تولید پایلوت اتاق تصمیم</li><li>طراحی فرم عضویت باشگاه</li></ul></article>
+  <article class="card span4"><span class="tag">روز ۳۱ تا ۶۰</span><h3>انتشار و جذب</h3><ul><li>انتشار اولین اپیزود بلند پروژه</li><li>استخراج و انتشار ریلزها</li><li>انتشار گفتگو با مهمان داخلی و آنلاین</li><li>جذب اعضای اولیه باشگاه</li><li>معرفی اولین پروژه عضو</li></ul></article>
+  <article class="card span4"><span class="tag">روز ۶۱ تا ۹۰</span><h3>توسعه و بهینه‌سازی</h3><ul><li>تکمیل و انتشار روایت پروژه</li><li>ادامه گفتگوها و توسعه شبکه مهمانان</li><li>اجرای یک نشست تخصصی</li><li>ساخت مسیر ثبت و پیگیری لید</li><li>تحلیل نتایج و طراحی فصل بعد</li></ul></article>
+ </div>
+ <h3 style="margin-top:34px">ریتم انتشار پیشنهادی</h3>
+ <table class="table"><thead><tr><th>نوع محتوا</th><th>ریتم شروع</th><th>هدف</th></tr></thead><tbody>
+ <tr><td>اپیزود بلند یوتیوب</td><td>هر ۳ تا ۵ هفته یک پروژه، متناسب با زمان واقعی اجرا</td><td>اعتماد و نمونه‌کار</td></tr>
+ <tr><td>اتاق تصمیم</td><td>هر دو هفته یک قسمت</td><td>اعتبار و ارتباطات</td></tr>
+ <tr><td>ریلزهای برش‌خورده</td><td>۲ تا ۴ خروجی در هفته</td><td>کشف و توزیع</td></tr>
+ <tr><td>محتوای باشگاه</td><td>۱ تا ۲ خروجی در هفته</td><td>مشارکت و شبکه‌سازی</td></tr>
+ <tr><td>استوری</td><td>مستمر و وابسته به فعالیت روز</td><td>تعامل و هدایت به اقدام</td></tr>
+ </tbody></table>
+ <p class="muted" style="font-size:.85rem">این ریتم، پیشنهاد اولیه است و پس از مشخص‌شدن ظرفیت تیم، بودجه تولید، تعداد پروژه‌های در دسترس و وضعیت فعلی کانال‌ها نهایی می‌شود.</p>
+</div></section>
+
+<section id="measurement"><div class="wrap">
+ <div class="section-head"><div class="kicker">09 / BUSINESS MEASUREMENT</div><h2>موفقیت را با چه چیزی می‌سنجیم؟</h2><p>ویو و فالوئر مهم‌اند، اما برای کسب‌وکاری با هدف قراردادهای بزرگ، شاخص نهایی باید کیفیت ارتباطات و فرصت‌های تجاری باشد.</p></div>
+ <div class="grid">
+  <article class="card span4"><div class="metric">Reach</div><h3>دیده‌شدن هدفمند</h3><p>دسترسی به مخاطبان مرتبط، سهم مخاطب حرفه‌ای، بازدید پروفایل و رشد مخاطبان هدف.</p></article>
+  <article class="card span4"><div class="metric">Trust</div><h3>اعتماد و مصرف محتوا</h3><p>میانگین زمان تماشا، نگهداشت ویدیو، تکمیل تماشا، ذخیره، اشتراک‌گذاری و بازگشت مخاطب.</p></article>
+  <article class="card span4"><div class="metric">Network</div><h3>توسعه شبکه</h3><p>تعداد مهمانان هدف، اعضای واجد شرایط، پروژه‌های معرفی‌شده و ارتباطات جدید.</p></article>
+  <article class="card span6"><div class="metric">Qualified Leads</div><h3>سرنخ‌های واجد شرایط</h3><p>درخواست‌های بررسی نقشه، تماس سازندگان، جلسات فنی، تعداد واحد یا مقیاس پروژه و زمان احتمالی تصمیم‌گیری.</p></article>
+  <article class="card span6"><div class="metric">Pipeline & Revenue</div><h3>فرصت فروش و قرارداد</h3><p>ارزش فرصت‌های فروش ایجادشده، مرحله مذاکره، نرخ تبدیل و قراردادهایی که منبع آشنایی آن‌ها محتوا یا برنامه‌های رسانه‌ای بوده است.</p></article>
+ </div>
+ <div class="callout" style="margin-top:18px"><b>روش انتساب:</b> لینک اختصاصی، فرم درخواست، سؤال «از چه طریقی با ما آشنا شدید؟» و ثبت منبع لید در CRM یا فایل پیگیری. فروش‌های B2B ممکن است چرخه تصمیم طولانی داشته باشند؛ بنابراین علاوه بر قرارداد نهایی، ارزش Pipeline و پیشرفت جلسات نیز ماهانه گزارش می‌شود.</div>
+</div></section>
+
+<section><div class="wrap">
+ <div class="section-head"><div class="kicker">10 / THE OUTCOME</div><h2>در نهایت چه چیزی به همایون اسمارت اضافه می‌شود؟</h2></div>
+ <div class="grid">
+  <article class="card span6"><h3>یک رسانه تخصصی با هویت مستقل</h3><p>همایون اسمارت فقط درباره کالاهای خودش صحبت نمی‌کند؛ به محل گفتگو و یادگیری درباره صنعت ساختمان تبدیل می‌شود.</p></article>
+  <article class="card span6"><h3>نمونه‌کارهایی که فرایند را اثبات می‌کنند</h3><p>ویدیوهای پروژه نشان می‌دهند تیم چگونه از نیاز کارفرما به طراحی، اجرا و تحویل می‌رسد.</p></article>
+  <article class="card span6"><h3>دسترسی به تصمیم‌گیرندگان بیشتر</h3><p>مهمانان، اعضای باشگاه و انتشار مشترک، راه ارتباط با سازندگان، مهندسان و پیمانکاران جدید را باز می‌کنند.</p></article>
+  <article class="card span6"><h3>محتوای چندمنظوره و ماندگار</h3><p>هر پروژه و گفتگو به چندین خروجی برای اینستاگرام، یوتیوب، صفحه فروش و جلسات مذاکره تبدیل می‌شود.</p></article>
+ </div>
+ <div class="callout" style="margin-top:22px"><div class="quote">«من نمی‌خواهم فقط برای همایون اسمارت محتوا تولید کنم؛ می‌خواهم رسانه‌ای بسازم که سازندگان و متخصصان صنعت ساختمان، همایون اسمارت را به‌عنوان یکی از مراجع قابل‌توجه این حوزه بشناسند؛ رسانه‌ای که هم اعتبار می‌سازد، هم ارتباط ایجاد می‌کند و هم مسیر فروش پروژه‌های بزرگ را کوتاه‌تر و قابل‌اندازه‌گیری‌تر می‌کند.»</div></div>
+ <p class="muted" style="margin-top:22px">برای شروع همکاری، قدم اول بررسی داده‌های فعلی، تعیین ظرفیت تولید و انتخاب پروژه پایلوت «از نقشه تا کلید» است. پس از آن، تقویم نهایی، مسئولیت‌ها و شاخص‌های ماه اول مشخص می‌شوند.</p>
+ <a class="cta" href="#top">بازگشت به ابتدای پیشنهاد ↑</a>
+</div></section>
+<footer class="footer"><div class="wrap"><strong>HOMAYOUN SMART</strong><br>Social Media & YouTube Growth Strategy<br><span style="font-size:.8rem">پیشنهاد استراتژیک توسعه رسانه و ارتباطات B2B</span></div></footer>
+</body></html>
